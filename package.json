@@ -1,0 +1,26 @@
+{
+  "name": "inference-model-shard-loader-validator",
+  "version": "1.0.0",
+  "description": "推理模型 shard 并发加载校验器：同版本摘要冲突、部分 mmap、引用计数、current 指针与回滚恢复规划",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "shard-loader-validator": "bin/shard-loader-validator.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./errors": "./src/errors.js",
+    "./mmap": "./src/mmap.js",
+    "./analyze": "./src/analyze.js",
+    "./loader": "./src/loader.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/incident-demo.js",
+    "analyze": "node bin/shard-loader-validator.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
